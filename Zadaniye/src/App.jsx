@@ -1,4 +1,4 @@
-import RenderCounter from './RenderCounter';
+import RenderCounter from './components/RenderCounter';
 
 function App() {
   return (
