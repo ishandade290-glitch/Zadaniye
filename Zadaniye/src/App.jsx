@@ -1,18 +1,12 @@
-import { useState } from 'react'
-import './App.css'
-import WelcomeMessages from './components/RenderCounter'
+import RenderCounter from './RenderCounter';
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <div>
-        <WelcomeMessages username = {"Maksat"}/>
-      </div>
-        
-    </>
-  )
+    <div>
+      <h1>Подсчёт рендеров</h1>
+      <RenderCounter />
+    </div>
+  );
 }
 
-export default App
+export default App;
