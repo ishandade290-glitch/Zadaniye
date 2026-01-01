@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import './App.css'
-import WelcomeMessages from './components/WelcomeMessages'
+import WelcomeMessages from './components/RenderCounter'
 
 function App() {
   const [count, setCount] = useState(0)
