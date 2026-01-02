@@ -1,12 +1,7 @@
-import RenderCounter from './components/RenderCounter';
+import ThemeToggle from "./components/ThemeToggle";
 
 function App() {
-  return (
-    <div>
-      <h1>Подсчёт рендеров</h1>
-      <RenderCounter />
-    </div>
-  );
+  return <ThemeToggle />;
 }
 
 export default App;
