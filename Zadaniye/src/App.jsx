@@ -1,21 +1,25 @@
-import { useState } from "react";
-import UserForm from "./components/UserForm";
-import UserList from "./components/UserList";
+import React from "react";
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import Subscription from "./pages/Subscription";
 
 function App() {
-  const [editingUser, setEditingUser] = useState(null);
-
   return (
-    <div>
-      <h1>CRUD пользователей (Redux Toolkit)</h1>
+    <BrowserRouter>
+      <nav>
+        <Link to="/">Вход</Link> |{" "}
+        <Link to="/register">Регистрация</Link> |{" "}
+        <Link to="/subscription">Подписка</Link>
+      </nav>
 
-      <UserForm
-        editingUser={editingUser}
-        setEditingUser={setEditingUser}
-      />
-
-      <UserList setEditingUser={setEditingUser} />
-    </div>
+      <Routes>
+        <Route path="/" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+        <Route path="/subscription" element={<Subscription />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
